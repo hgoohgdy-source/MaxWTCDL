@@ -1,0 +1,90 @@
+{
+  "problematic": [
+    {
+      "scale": "m30_n150",
+      "file": "inst_000.pt",
+      "rl": 559.3247612714767,
+      "gcov": 559.48291015625,
+      "diff": -0.1581488847732544,
+      "cache_file": "data/wtcdl/cross_scale_m30_n150_rl.json"
+    },
+    {
+      "scale": "m30_n150",
+      "file": "inst_002.pt",
+      "rl": 498.56309616565704,
+      "gcov": 498.56317138671875,
+      "diff": -7.522106170654297e-05,
+      "cache_file": "data/wtcdl/cross_scale_m30_n150_rl.json"
+    },
+    {
+      "scale": "m30_n150",
+      "file": "inst_004.pt",
+      "rl": 555.0410053730011,
+      "gcov": 557.7415161132812,
+      "diff": -2.7005107402801514,
+      "cache_file": "data/wtcdl/cross_scale_m30_n150_rl.json"
+    },
+    {
+      "scale": "m30_n150",
+      "file": "inst_007.pt",
+      "rl": 464.81331396102905,
+      "gcov": 464.8133544921875,
+      "diff": -4.0531158447265625e-05,
+      "cache_file": "data/wtcdl/cross_scale_m30_n150_rl.json"
+    },
+    {
+      "scale": "m30_n150",
+      "file": "inst_009.pt",
+      "rl": 467.273889541626,
+      "gcov": 467.2739562988281,
+      "diff": -6.67572021484375e-05,
+      "cache_file": "data/wtcdl/cross_scale_m30_n150_rl.json"
+    },
+    {
+      "scale": "m20_n200",
+      "file": "inst_003.pt",
+      "rl": 473.90684616565704,
+      "gcov": 509.8346252441406,
+      "diff": -35.92777907848358,
+      "cache_file": "data/wtcdl/cross_scale_m20_n200_rl.json"
+    },
+    {
+      "scale": "m30_n300",
+      "file": "inst_001.pt",
+      "rl": 760.5830382108688,
+      "gcov": 801.69384765625,
+      "diff": -41.110809445381165,
+      "cache_file": "data/wtcdl/cross_scale_m30_n300_rl.json"
+    },
+    {
+      "scale": "m30_n300",
+      "file": "inst_002.pt",
+      "rl": 797.0219242572784,
+      "gcov": 822.3609619140625,
+      "diff": -25.339037656784058,
+      "cache_file": "data/wtcdl/cross_scale_m30_n300_rl.json"
+    },
+    {
+      "scale": "m30_n300",
+      "file": "inst_007.pt",
+      "rl": 832.9799845218658,
+      "gcov": 832.9800415039062,
+      "diff": -5.698204040527344e-05,
+      "cache_file": "data/wtcdl/cross_scale_m30_n300_rl.json"
+    },
+    {
+      "scale": "m30_n300",
+      "file": "inst_009.pt",
+      "rl": 776.8743965625763,
+      "gcov": 786.8130493164062,
+      "diff": -9.938652753829956,
+      "cache_file": "data/wtcdl/cross_scale_m30_n300_rl.json"
+    }
+  ],
+  "count": 10,
+  "by_scale": {
+    "m30_n150": 5,
+    "m20_n200": 1,
+    "m30_n300": 4
+  }
+}
