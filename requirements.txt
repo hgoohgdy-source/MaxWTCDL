@@ -1,5 +1,0 @@
-torch>=2.0.0
-torch_geometric>=2.4.0
-ortools>=9.7
-numpy
-matplotlib
